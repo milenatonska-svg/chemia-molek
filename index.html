@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Molek — przyjazny korepetytor chemii rozszerzonej. Ucz się krok po kroku."
+    />
+    <title>Molek — chemia, która ma sens</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Molek — strona główna">
+          <span class="brand-mark" aria-hidden="true">m</span>
+          <span>molek<span class="brand-dot">.</span></span>
+        </a>
+
+        <div class="sidebar-label">MENU</div>
+        <nav class="main-nav" aria-label="Menu główne">
+          <a class="nav-link active" href="#start"><span class="nav-icon">⌂</span> Mój pulpit</a>
+          <a class="nav-link" href="#tutor"><span class="nav-icon">✳</span> Zapytaj Molka</a>
+          <a class="nav-link" href="#topics"><span class="nav-icon">▤</span> Powtórki</a>
+        </nav>
+
+        <div class="sidebar-label topics-label">TWOJA NAUKA</div>
+        <a class="nav-link" href="#topics"><span class="topic-dot mint"></span> Stechiometria</a>
+        <a class="nav-link" href="#topics"><span class="topic-dot lilac"></span> Roztwory</a>
+        <a class="nav-link" href="#topics"><span class="topic-dot coral"></span> Reakcje redoks</a>
+
+        <div class="sidebar-bottom">
+          <div class="streak-card">
+            <div class="streak-icon">✦</div>
+            <div>
+              <strong>Dobry rytm!</strong>
+              <span>3 dni nauki z rzędu</span>
+            </div>
+            <span class="streak-count">3</span>
+          </div>
+          <div class="profile">
+            <div class="avatar">Z</div>
+            <div class="profile-copy"><strong>Hej, Zosiu!</strong><span>Uczennica</span></div>
+            <button class="more-button" aria-label="Więcej opcji">•••</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="start">
+        <header class="topbar">
+          <a class="mobile-brand" href="#start" aria-label="Molek — strona główna"><span class="brand-mark">m</span><span>molek<span class="brand-dot">.</span></span></a>
+          <div class="breadcrumb">Twoje miejsce do nauki <span>/</span> <strong>Pulpit</strong></div>
+          <div class="topbar-right">
+            <span class="today-date" id="today-date"></span>
+            <button class="icon-button" aria-label="Powiadomienia">♧<i></i></button>
+          </div>
+        </header>
+
+        <section class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="sparkle">✦</span> TWÓJ CHEMICZNY KOMPAN</div>
+            <h1>Cześć, Zosiu! <span class="wave">✋</span></h1>
+            <p class="welcome-copy">Małe kroki, wielkie reakcje. Co dziś rozgryzamy?</p>
+          </div>
+          <div class="week-card">
+            <div class="week-heading"><span>Twój tydzień</span><span class="week-total">3 <small>/ 5 dni</small></span></div>
+            <div class="week-days" aria-label="Aktywność w tym tygodniu">
+              <div class="day active"><span>P</span><i>✓</i></div>
+              <div class="day active"><span>W</span><i>✓</i></div>
+              <div class="day active"><span>Ś</span><i>✓</i></div>
+              <div class="day"><span>C</span><i></i></div>
+              <div class="day"><span>P</span><i></i></div>
+              <div class="day"><span>S</span><i></i></div>
+              <div class="day"><span>N</span><i></i></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="hero-card" aria-label="Poznaj swojego korepetytora">
+          <div class="hero-copy">
+            <div class="hero-kicker"><span class="live-dot"></span> MOLEK JEST GOTOWY</div>
+            <h2>Chemia? Rozgryźmy<br />ją <em>razem.</em></h2>
+            <p>Zapytaj, wrzuć zdjęcie zadania albo poproś o wyjaśnienie. Bez stresu — krok po kroku.</p>
+            <a class="hero-button" href="#tutor">Zacznijmy naukę <span>↗</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <span class="bubble bubble-a">H₂O</span>
+            <span class="bubble bubble-b">NaCl</span>
+            <span class="bubble bubble-c">+</span>
+            <div class="molek">
+              <div class="molek-ear ear-left"></div><div class="molek-ear ear-right"></div>
+              <div class="molek-body">
+                <div class="molek-eye eye-left"></div><div class="molek-eye eye-right"></div>
+                <div class="molek-cheek cheek-left"></div><div class="molek-cheek cheek-right"></div>
+                <div class="molek-smile"></div>
+                <div class="molek-belly"><span>m</span></div>
+              </div>
+              <div class="molek-arm"></div>
+              <div class="molek-foot foot-left"></div><div class="molek-foot foot-right"></div>
+              <span class="molek-spark">✦</span>
+            </div>
+            <div class="hero-caption">Twój kumpel od chemii</div>
+          </div>
+          <div class="hero-decoration decor-one"></div><div class="hero-decoration decor-two"></div>
+        </section>
+
+        <section class="content-grid">
+          <div class="left-column">
+            <section class="section-block" id="topics">
+              <div class="section-heading">
+                <div><h3>Wskakuj do tematu</h3><p>Krótkie powtórki, które robią różnicę.</p></div>
+                <button class="text-button" type="button">Wszystkie tematy <span>→</span></button>
+              </div>
+              <div class="topic-grid">
+                <button class="topic-card topic-mint" data-prompt="Wyjaśnij mi stechiometrię na prostym przykładzie">
+                  <span class="topic-symbol">⚖</span><span class="topic-name">Stechiometria</span><span class="topic-meta">8 krótkich lekcji</span><span class="topic-arrow">↗</span>
+                </button>
+                <button class="topic-card topic-lilac" data-prompt="Wytłumacz mi stężenie molowe i pokaż przykład">
+                  <span class="topic-symbol">◉</span><span class="topic-name">Roztwory</span><span class="topic-meta">6 krótkich lekcji</span><span class="topic-arrow">↗</span>
+                </button>
+                <button class="topic-card topic-peach" data-prompt="Wytłumacz mi reakcje redoks krok po kroku">
+                  <span class="topic-symbol">⇄</span><span class="topic-name">Reakcje redoks</span><span class="topic-meta">9 krótkich lekcji</span><span class="topic-arrow">↗</span>
+                </button>
+              </div>
+            </section>
+
+            <section class="practice-card">
+              <div class="practice-icon">✎</div>
+              <div class="practice-copy"><span>MAŁA POWTÓRKA</span><h3>Masz 5 minut?</h3><p>Rozwiąż jedno zadanie i utrwal wiedzę na dziś.</p></div>
+              <button class="practice-button" data-prompt="Ułóż mi krótkie zadanie z chemii rozszerzonej o stechiometrii. Daj mi najpierw spróbować, nie podawaj od razu odpowiedzi.">Daj mi zadanie <span>→</span></button>
+            </section>
+          </div>
+
+          <aside class="tutor-panel" id="tutor">
+            <div class="tutor-heading">
+              <div class="mini-molek"><span>m</span><i></i></div>
+              <div><h3>Pogadaj z Molkiem</h3><p><span class="online-dot"></span> Jestem tutaj, pytaj śmiało!</p></div>
+              <button class="panel-menu" aria-label="Więcej opcji">•••</button>
+            </div>
+            <div class="chat-content" id="chat-content" aria-live="polite">
+              <div class="chat-time">DZISIAJ, 10:42</div>
+              <div class="message-row">
+                <div class="chat-avatar">m</div>
+                <div class="message-stack">
+                  <div class="chat-message">Hej! 👋 Jestem Molek. Z czym dziś mogę Ci pomóc?</div>
+                  <span class="message-time">10:42</span>
+                </div>
+              </div>
+              <div class="suggestion-label">MOŻE ZAPYTASZ O...</div>
+              <div class="suggestions">
+                <button class="suggestion" data-prompt="Jak obliczyć pH roztworu HCl o stężeniu 0,01 mol/dm³?">Jak obliczyć pH?</button>
+                <button class="suggestion" data-prompt="Wyjaśnij mi stechiometrię na prostym przykładzie">Wytłumacz stechiometrię</button>
+                <button class="suggestion" data-prompt="Pomóż mi zrozumieć reakcje redoks">Reakcje redoks</button>
+              </div>
+            </div>
+            <form class="chat-form" id="chat-form">
+              <label class="sr-only" for="chat-input">Napisz pytanie do Molka</label>
+              <textarea id="chat-input" rows="1" placeholder="Napisz, co chcesz zrozumieć..." maxlength="1200"></textarea>
+              <div class="chat-actions">
+                <div>
+                  <button class="attach-button" type="button" id="photo-button" aria-label="Dodaj zdjęcie" title="Dodaj zdjęcie">＋</button>
+                  <input id="photo-input" type="file" accept="image/*" hidden />
+                  <span class="photo-hint">Dodaj zdjęcie zadania</span>
+                </div>
+                <button class="send-button" type="submit" aria-label="Wyślij pytanie">↑</button>
+              </div>
+              <div class="upload-preview" id="upload-preview" hidden></div>
+            </form>
+            <p class="privacy-note">Molek tłumaczy prosto, bez oceniania <span>✦</span></p>
+          </aside>
+        </section>
+        <footer class="footer-note">Ucz się w swoim tempie. <span>Każdy atom wiedzy się liczy.</span><small>Wersja demonstracyjna: odpowiedzi są przykładowe, a treść zdjęcia trzeba przepisać.</small></footer>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
